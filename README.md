@@ -23,11 +23,13 @@ Este repositório compila os cadernos desenvolvidos durante a Iniciação Cient�
 
 ## Como Executar os Códigos
 
-1. **Abra o ambiente Jupyter:**
-   - **Via VS Code:** abra a pasta `ic-computacao-quantica` no editor (com as extensões *Python* e *Jupyter* instaladas), abra o caderno desejado em `notebooks/` e selecione o interpretador `.venv` no canto superior direito.
-   - **Via navegador:** com o ambiente virtual ativado no terminal, execute:
-     ```bash
-     jupyter notebook notebooks/
-     ```
-2. **Execute as células em ordem:** utilize a opção **Restart & Run All** (ou *Clear All Outputs* seguido de *Run All*) para garantir que todas as variáveis e circuitos sejam inicializados sequencialmente do início ao fim.
-3. **Reprodutibilidade:** todas as simulações estocásticas utilizam sementes controladas via `numpy.random.SeedSequence`, permitindo reproduzir exatamente os pontos experimentais e as tabelas apresentadas no relatório.
+Pelo Navegador via Google Colab (sem instalação local)
+
+1. Acesse [colab.research.google.com](https://colab.research.google.com) e, na janela inicial, clique na aba **GitHub**.
+2. Pesquise por `david-riboldi/ic-computacao-quantica` (ou cole a URL do repositório) e selecione o caderno `.ipynb` desejado.
+3. No menu superior, clique em **Ambiente de execução → Executar tudo** (*Runtime → Run all*).
+
+Obs.: Como o Colab não inclui o Qiskit por padrão, se não tiver sido executado, execute o comando abaixo, apenas uma vez, na primeira célula dos cadernos que utilizam circuitos quânticos:
+   ```python
+   %pip install qiskit qiskit-aer
+   ```
